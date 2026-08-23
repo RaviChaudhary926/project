@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backgrounds</title>
+
+    <style>
+        *{
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .banner{
+            width: 700px;
+            height: 400px;
+            box-shadow: 0 0 15px;
+            border: 5px ridge greenyellow;
+            border-radius: 30px;
+            margin: 5% auto;
+
+            /* Gradient Color
+            -----------
+            1. Linear
+            2. Radial 
+            3. Conic
+             */
+             background: linear-gradient(to top left, red, blue );
+
+             /* 
+             to left, to right, to top, to bottom, to top left, to top right, to bottom left, to bottom right
+             */
+
+             background: radial-gradient(circle at top right, red, blue );
+
+             background: conic-gradient(at top, red, blue, orange, yellow,red);
+
+             background: url(https://png.pngtree.com/thumb_back/fh260/back_pic/02/50/63/71577e1cf59d802.jpg);
+             background-repeat: no-repeat;
+             background-size:cover;
+             background-position:bottom ;
+
+
+             background:linear-gradient(to top left, rgba(255, 0, 0, 0.311),rgba(0, 0, 255, 0.392)), url(https://png.pngtree.com/thumb_back/fh260/back_pic/02/50/63/71577e1cf59d802.jpg) ;
+
+
+
+        }
+    </style>
+
+</head>
+<body>
+    
+    <div class="banner"></div>
+
+
+
+
+
+
+</body>
+</html>
